@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pepper Disease Detection</title>
+</head>
+<body>
+    <h2>Upload Leaf Image</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if disease %}
+        <h3>Disease: {{ disease }}</h3>
+        <p>Confidence: {{ confidence }}</p>
+
+        <h4>Weather Conditions</h4>
+        <p>Temperature: {{ temperature }} °C</p>
+        <p>Humidity: {{ humidity }} %</p>
+        <p>Rain: {{ rain }} mm</p>
+
+        <h4>Estimated Risk: {{ risk }}</h4>
+
+        <img src="{{ url_for('static', filename='uploads/' + image) }}" width="300">
+    {% endif %}
+</body>
+</html>

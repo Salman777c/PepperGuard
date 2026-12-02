@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node and Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Uploaded images
+Backend/static/uploads/*
+!Backend/static/uploads/.gitkeep
+
+# Editor files
+.vscode/
